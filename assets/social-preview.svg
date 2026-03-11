@@ -1,0 +1,71 @@
+<svg width="1280" height="640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <clipPath id="iconClip">
+      <rect x="540" y="40" width="200" height="200" rx="40"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- Icon background -->
+  <rect x="540" y="40" width="200" height="200" rx="40" fill="#2563eb"/>
+  <text x="640" y="170" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="bold" font-style="italic" fill="white" text-anchor="middle">PyP</text>
+
+  <!-- Title -->
+  <text x="640" y="310" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="white" text-anchor="middle">
+    Pico y Placa en Colombia
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="370" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#bfdbfe" text-anchor="middle">
+    Guia completa y actualizada para todas las ciudades
+  </text>
+
+  <!-- Digit cards -->
+  <g transform="translate(340, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#ef4444"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">1</text>
+  </g>
+  <g transform="translate(415, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#ef4444"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">2</text>
+  </g>
+  <g transform="translate(490, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#22c55e"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">3</text>
+  </g>
+  <g transform="translate(565, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#22c55e"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">4</text>
+  </g>
+  <g transform="translate(640, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#ef4444"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">5</text>
+  </g>
+  <g transform="translate(715, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#ef4444"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">6</text>
+  </g>
+  <g transform="translate(790, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#22c55e"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">7</text>
+  </g>
+  <g transform="translate(865, 410)">
+    <rect x="0" y="0" width="60" height="75" rx="8" fill="#22c55e"/>
+    <text x="30" y="50" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white" text-anchor="middle">8</text>
+  </g>
+
+  <!-- Stats -->
+  <text x="640" y="555" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#93c5fd" text-anchor="middle">
+    49 ciudades  ·  Particulares  ·  Taxis  ·  Carga  ·  Actualizado 2026
+  </text>
+
+  <!-- URL -->
+  <text x="640" y="610" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle">
+    pyphoy.co
+  </text>
+</svg>
